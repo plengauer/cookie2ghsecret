@@ -1,9 +1,8 @@
 name: OpenTelemetry
 on:
-  workflow_run:
+  workflow_run: # zizmor: ignore[dangerous-triggers] No untrusted code is run.
     workflows:
       - .github/workflows/copilot-setup-steps.yml
-      - Analyze
       - Autobackport
       - Autoversion
       - Claude
@@ -13,9 +12,6 @@ on:
       - Copilot code review
       - Dependency Graph
       - OpenAI Codex
-      - Recompile Agentic Workflows
-      - Release
-      - Renovate
     types:
       - completed
 jobs:
