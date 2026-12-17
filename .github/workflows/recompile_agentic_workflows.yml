@@ -36,7 +36,7 @@ jobs:
         run: |
           gh extension install github/gh-aw
           gh aw compile --approve
-      - uses: plengauer/opentelemetry-github/actions/instrument/deploy-local@bd10fab7b875725ea1cd2dd3c13450fd018df19d # v5.68.0
+      - uses: plengauer/opentelemetry-github/actions/instrument/deploy-local@c4b54d70bde4e9144ef7e08efdbe21eb4a72d5fc # v5.69.0
         with:
           github_token: ${{ secrets.ACTIONS_GITHUB_TOKEN }}
         env:
